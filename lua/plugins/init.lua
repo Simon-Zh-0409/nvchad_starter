@@ -84,6 +84,8 @@ return {
 
   {
     "nvim-tree/nvim-tree.lua",
+    -- Early Neovim 0.13 builds lack the SessionWritePre event used since nvim-tree 1.19.
+    tag = vim.fn.has("nvim-0.13") == 1 and vim.fn.exists("##SessionWritePre") == 0 and "v1.18.0" or nil,
     opts = {
       git = {
         enable = true,
