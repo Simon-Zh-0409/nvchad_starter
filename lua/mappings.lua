@@ -3,7 +3,6 @@ require "nvchad.mappings"
 local map = vim.keymap.set
 
 map("n", ";", ":", { desc = "enter command mode", nowait = true })
-map("i", "jk", "<ESC>")
 
 map("n", "<leader>q", "<cmd>q<CR>", { desc = "close current window" })
 map("n", "<leader>l", "<cmd>set splitright<CR><cmd>vsplit<CR>", { desc = "vertical split" })
